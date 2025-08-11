@@ -1,10 +1,9 @@
+/Plugins/*
 Binaries
 DerivedDataCache
 Intermediate
 Saved
 Build
-/Plugins/**
-Plugins/Developer/RiderLink/
 
 .idea/
 *.user
